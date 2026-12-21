@@ -51,7 +51,7 @@ def triangulate_dlt(x, P, K):
     A = np.stack([rows_u, rows_v], axis=1).reshape(-1, 4)   # (2N, 4)
 
     _, _, Vh = svd(A, full_matrices=False)
-    Xh = Vh[-1]
+    Xh = Vh[-1].conj()
     return (Xh / Xh[-1])[:3]
 
 
@@ -61,7 +61,7 @@ def triangulate_points(x_per_view, P, K):
     """
     Triangulate M 3-D points observed in N ≥ 2 camera views.
 
-    A thin vectorised wrapper around ``triangulate_multiview`` that processes
+    A thin vectorised wrapper around ``triangulate_dlt`` that processes
     each of the M points in turn.
 
     Input coordinates follow image convention (``[v, u]`` = ``[row, col]``),

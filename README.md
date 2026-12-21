@@ -14,8 +14,10 @@ The measured data is published separately as an open dataset on Zenodo:
 
 ## Setup
 
-Python 3.11+ is required. `requirements.txt` pins the versions the notebook was tested
-against; newer versions will likely also work.
+Python 3.13 or newer is required (tested with Python 3.14). `requirements.txt` pins the
+versions the notebook was tested against; newer versions will likely also work. The complete
+tested environment, with the exact versions of all installed packages, is listed in
+`requirements-lock.txt`.
 
 ```bash
 git clone git@github.com:ladisk/mssp-image-tutorial.git
@@ -45,6 +47,7 @@ methods/                              # reusable Python modules
     calibration.py                    # intrinsic and extrinsic camera calibration
     triangulation.py                  # DLT point triangulation and ODS reconstruction
     modal.py                          # FRF estimation and modal analysis utilities
+    synthetic.py                      # synthetic measurement chain for the error-propagation example
     visualization.py                  # plotting and animation helpers
     utils.py                          # general utilities (I/O, image loading)
 data/
@@ -112,7 +115,7 @@ Excitation force and reference acceleration are sampled at 25 600 Hz, hardware-s
 | Record | Excitation | Camera views | Repetitions | Used in |
 |--------|-----------|--------------|-------------|---------|
 | `plate_sweep` | swept sine, 60–500 Hz | 2, triangulated into 3-D displacements | 4 (view 0), 1 (view 1) | Sec. 5.1–5.3: FRFs, hybrid EMA, MAC |
-| `plate_random` | broadband random, 60–500 Hz | 2, independent (OMA repeatability check) | 1 per view | Sec. 5.4: OMA |
+| `plate_random` | broadband random, 60–500 Hz | 2, independent (OMA repeatability check) | 1 per view | Sec. 5.5: OMA |
 
 ---
 
@@ -128,7 +131,7 @@ Force and acceleration time series, one file per view and repetition:
 
 ```
 InputTask/
-    data          float64 (51200, 3)   columns: force [N], acceleration [m/s²], trigger
+    data          float64 (51200, 3)   columns: force [N], acceleration [g], trigger
     time          float64 (51200,)     time axis [s]
     channel_names str list             ['force', 'acc', 'trigger']
     sample_rate   int                  25600 [Hz]

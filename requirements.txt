@@ -18,4 +18,6 @@ pyMRAW==0.33.0
 pyidi==1.4.0
 napari==0.6.5
 sdypy==0.5.1
+sdypy-ema==0.32.0
 pyOMA-2[plot]==1.4.2
+pyLump==0.2.0
