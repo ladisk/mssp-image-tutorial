@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this code, please cite the paper (preferred-citation) and the dataset (references)."
+message: "If you use this code, please cite the paper (preferred-citation), the dataset (references) and the archived code release (doi)."
 type: software
 title: "High-Speed-Camera-Based Structural Dynamics Identification: An Open-Source-Supported Tutorial (code repository)"
 authors:
@@ -15,6 +15,14 @@ authors:
     affiliation: University of Ljubljana, Faculty of Mechanical Engineering
     email: janko.slavic@fs.uni-lj.si
 license: MIT
+doi: 10.5281/zenodo.25515351
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25515351
+    description: "Concept DOI: all versions of the code, resolves to the latest release."
+  - type: doi
+    value: 10.5281/zenodo.25515352
+    description: "Version DOI of release v1.0.0, which reproduces the results reported in the paper."
 repository-code: https://github.com/ladisk/mssp-image-tutorial
 keywords:
   - high-speed camera

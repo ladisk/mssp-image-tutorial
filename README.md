@@ -10,6 +10,10 @@
 The measured data is published separately as an open dataset on Zenodo:
 [10.5281/zenodo.22770610](https://doi.org/10.5281/zenodo.22770610) (CC BY 4.0).
 
+The code is archived on Zenodo: [10.5281/zenodo.25515351](https://doi.org/10.5281/zenodo.25515351)
+(all versions). Release v1.0.0, which reproduces the results reported in the paper, has the
+version DOI [10.5281/zenodo.25515352](https://doi.org/10.5281/zenodo.25515352).
+
 ---
 
 ## Setup
@@ -154,7 +158,7 @@ view 1    float64 (n_points, 10000, 2)   n_points = 100 (plate_sweep), 25 (plate
 
 ## Citation
 
-Please cite both the paper and the dataset.
+Please cite the paper and the dataset, and the archived code release if you use the code.
 
 ```bibtex
 @article{gorjup2026tutorial,
@@ -176,6 +180,17 @@ Please cite both the paper and the dataset.
   doi       = {10.5281/zenodo.22770610},
   url       = {https://doi.org/10.5281/zenodo.22770610},
 }
+
+@software{gorjup2026code,
+  author    = {Gorjup, Domen and Zaletelj, Klemen and Slavi\v{c}, Janko},
+  title     = {High-Speed-Camera-Based Structural Dynamics Identification:
+               An Open-Source-Supported Tutorial (code repository)},
+  year      = {2026},
+  version   = {1.0.0},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25515352},
+  url       = {https://doi.org/10.5281/zenodo.25515352},
+}
 ```
 
 ## Authors
@@ -183,3 +198,5 @@ Please cite both the paper and the dataset.
 - Domen Gorjup, University of Ljubljana, Faculty of Mechanical Engineering
 - Klemen Zaletelj, University of Ljubljana, Faculty of Mechanical Engineering
 - Janko Slavič, University of Ljubljana, Faculty of Mechanical Engineering
+
+Laboratory for Dynamics of Machines and Structures (LADISK): [www.ladisk.si](https://www.ladisk.si)
